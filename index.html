@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Progress Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="background">
+
+    <div class="blob blob1"></div>
+
+    <div class="blob blob2"></div>
+
+    <div class="blob blob3"></div>
+
+    <div class="blob blob4"></div>
+
+</div>
+    <div class="app">
+
+      <header class="glass-header">
+
+    <button id="backBtn">
+        <svg class="back-icon"
+             viewBox="0 0 24 24"
+             width="24"
+             height="24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M15 18l-6-6 6-6"/>
+
+        </svg>
+    </button>
+
+    <h1 id="title">JEE Progress</h1>
+
+</header>
+
+        <main id="content">
+
+        </main>
+
+        <button id="addBtn">
+            +
+        </button>
+
+    </div>
+<!-- Add Chapter Modal -->
+    <!-- Glass Modal -->
+
+<div id="modalOverlay" class="overlay hidden">
+
+    <div id="modal" class="modal">
+
+        <h2>Add Chapter</h2>
+
+        <p class="subtitle">
+            Create a new chapter for this subject.
+        </p>
+
+        <label>Chapter Name</label>
+
+        <input
+            id="chapterName"
+            type="text"
+            placeholder="Current Electricity">
+
+        <label>Total Questions</label>
+
+        <input
+            id="totalQuestions"
+            type="number"
+            placeholder="250">
+
+        <div class="modal-buttons">
+
+            <button id="cancelBtn">
+                Cancel
+            </button>
+
+            <button id="createBtn">
+                Create
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
